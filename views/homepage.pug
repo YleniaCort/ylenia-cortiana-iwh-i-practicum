@@ -1,0 +1,23 @@
+doctype html
+html(lang='it')
+  head
+    meta(charset='UTF-8')
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Custom Object Table
+
+    a(href='/update-cobj') Add to this table
+
+    table
+      thead
+        tr
+          th Name
+          th Razza
+          th Età
+      tbody
+        each cane in cani
+          tr
+            td= cane.properties.name
+            td= cane.properties.razza
+            td= cane.properties.eta
