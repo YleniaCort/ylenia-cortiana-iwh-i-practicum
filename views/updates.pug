@@ -1,0 +1,22 @@
+doctype html
+html(lang='it')
+  head
+    meta(charset='UTF-8')
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Aggiungi un nuovo Cane
+
+    form(action='/update-cobj', method='POST')
+      label(for='name') Nome:
+      input(type='text', id='name', name='name', required)
+
+      label(for='razza') Razza:
+      input(type='text', id='razza', name='razza', required)
+
+      label(for='eta') Età:
+      input(type='number', id='eta', name='eta', required)
+
+      button(type='submit') Invia
+
+    a(href='/') Return to the homepage
